@@ -13,6 +13,6 @@ permissions:
 
 jobs:
   snyk-scan-ci:
-    uses: grafana/security-github-actions/.github/workflows/snyk_monitor.yml@b2c3d03db2e7d1a614092e1351922bd711a70bf1 # main
+    uses: grafana/security-github-actions/.github/workflows/snyk_monitor.yml@330c2040b84c053a217775042429801717646fd7 # main
     secrets:
       SNYK_TOKEN: ${{ secrets.SNYK_TOKEN }}
